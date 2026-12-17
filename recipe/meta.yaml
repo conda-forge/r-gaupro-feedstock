@@ -3,7 +3,7 @@
 
 package:
   name: r-gaupro
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 80a2265d5c046048b6bf64749ada72191e791e18ad7d74d3d85fd50215796670
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
