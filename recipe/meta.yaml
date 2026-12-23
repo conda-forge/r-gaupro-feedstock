@@ -1,18 +1,18 @@
-{% set version = '0.2.17' %}
+{% set version = "0.2.18" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-gaupro
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/GauPro_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/GauPro/GauPro_{{ version }}.tar.gz
-  sha256: 80a2265d5c046048b6bf64749ada72191e791e18ad7d74d3d85fd50215796670
+  sha256: d7273b8d1217e12292b1a58e74bc7d98acd36e1bb45ef2ed3318239abe892f2b
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
@@ -73,11 +73,8 @@ test:
 about:
   home: https://github.com/CollinErickson/GauPro
   license: GPL-3.0-only
-  summary: Fits a Gaussian process model to data. Gaussian processes are commonly used in computer
-    experiments to fit an interpolating model. The model is stored as an 'R6' object
-    and can be easily updated with new data. There are options to run in parallel, and
-    'Rcpp' has been used to speed up calculations. For more info about Gaussian process
-    software, see Erickson et al. (2018) <doi:10.1016/j.ejor.2017.10.002>.
+  summary: Fits a Gaussian process model to data. Gaussian processes are commonly used in computer experiments to fit an interpolating model. The model is stored as an 'R6' object and can be easily updated with new data. There are options to run in parallel, and 'Rcpp' has been used to speed up calculations. For more 
+    info about Gaussian process software, see Erickson et al. (2018) <doi:10.1016/j.ejor.2017.10.002>.
   license_family: GPL3
   license_file:
     - '{{ environ["PREFIX"] }}/lib/R/share/licenses/GPL-3'
